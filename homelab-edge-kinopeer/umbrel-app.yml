@@ -6,7 +6,7 @@ tagline: Kinopeer built from its main branch after every merge
 icon: https://raw.githubusercontent.com/MrShakhov/umbrel-homelab-edge/main/homelab-edge-kinopeer/icon.svg
 category: media
 # Set by the Kinopeer repository's Edge workflow: the version in its package.json and the commit.
-version: "1.4.0+2116e5f"
+version: "1.4.0+9f54a58"
 port: 8798
 description: >-
   Kinopeer as it is on its main branch, rebuilt after every merge: the changes that are not released yet, with the bugs that come with them. It runs next to the released Kinopeer and keeps its own settings, but works with the same qBittorrent and Prowlarr, so what it does to torrents is real.
@@ -19,9 +19,11 @@ support: https://github.com/kinopeer/kinopeer/issues
 gallery: []
 # Set by the Edge workflow: the commits since the previous edge build.
 releaseNotes: >-
-  - chore: release 1.4.0 (#732)
+  - chore: the login's tests hash at a cost that takes no time, all but the test of its own cost (#740)
 
-  - fix: test:mutants runs changed lines no test imports over the whole suite (#729)
+  - chore: main.test.ts closes its servers' connections instead of waiting 3 s for one (#737)
+
+  - chore: tracing tests close the connections they leave open instead of waiting for them (#736)
 dependencies:
   - qbittorrent
   - prowlarr
