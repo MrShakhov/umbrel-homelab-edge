@@ -6,7 +6,7 @@ tagline: Kinopeer built from its main branch after every merge
 icon: https://raw.githubusercontent.com/MrShakhov/umbrel-homelab-edge/main/homelab-edge-kinopeer/icon.svg
 category: media
 # Set by the Kinopeer repository's Edge workflow: the version in its package.json and the commit.
-version: "1.4.0+b0341d4"
+version: "1.4.0+a80221b"
 port: 8798
 description: >-
   Kinopeer as it is on its main branch, rebuilt after every merge: the changes that are not released yet, with the bugs that come with them. It runs next to the released Kinopeer and keeps its own settings, but works with the same qBittorrent and Prowlarr, so what it does to torrents is real.
@@ -19,13 +19,7 @@ support: https://github.com/kinopeer/kinopeer/issues
 gallery: []
 # Set by the Edge workflow: the commits since the previous edge build.
 releaseNotes: >-
-  - feat: phone sheets for one hand (#744)
-
-  - docs: npm test's limit is 35 seconds, with 1.4.0's measurement (#741)
-
-  - chore: remove test duplicates between layers found by the 1.4.0 release check (#739)
-
-  - chore: the failed source map upload's test has Sentry refuse the token, which the CLI doesn't retry (#738)
+  - feat: allowed addresses in Settings, beside KINOPEER_ALLOWED_HOSTS (#747)
 dependencies:
   - qbittorrent
   - prowlarr
