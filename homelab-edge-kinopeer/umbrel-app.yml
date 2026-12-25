@@ -6,7 +6,7 @@ tagline: Kinopeer built from its main branch after every merge
 icon: https://raw.githubusercontent.com/MrShakhov/umbrel-homelab-edge/main/homelab-edge-kinopeer/icon.svg
 category: media
 # Set by the Kinopeer repository's Edge workflow: the version in its package.json and the commit.
-version: "1.5.0+0a5d48e"
+version: "1.5.0+40e3d00"
 port: 8798
 description: >-
   Kinopeer as it is on its main branch, rebuilt after every merge: the changes that are not released yet, with the bugs that come with them. It runs next to the released Kinopeer and keeps its own settings, but works with the same qBittorrent and Prowlarr, so what it does to torrents is real.
@@ -19,11 +19,11 @@ support: https://github.com/kinopeer/kinopeer/issues
 gallery: []
 # Set by the Edge workflow: the commits since the previous edge build.
 releaseNotes: >-
-  - fix: Find sees a service on this machine whatever the resolver and the load (#843)
+  - chore: stand the integration stand's sign-in lock on a still clock (#847)
 
-  - docs: the retro of #705–#840 (#844)
+  - fix: give the Russian refused-connection sentence a verb for each check (#848)
 
-  - chore: give each run of the compose test its own prowlarr-setup log (#846)
+  - chore: a test puts a finger on a sheet once its opening slide is over (#850)
 dependencies:
   - qbittorrent
   - prowlarr
