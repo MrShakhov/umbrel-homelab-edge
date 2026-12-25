@@ -6,7 +6,7 @@ tagline: Kinopeer built from its main branch after every merge
 icon: https://raw.githubusercontent.com/MrShakhov/umbrel-homelab-edge/main/homelab-edge-kinopeer/icon.svg
 category: media
 # Set by the Kinopeer repository's Edge workflow: the version in its package.json and the commit.
-version: "1.5.0+713cfa1"
+version: "1.5.0+bd988fb"
 port: 8798
 description: >-
   Kinopeer as it is on its main branch, rebuilt after every merge: the changes that are not released yet, with the bugs that come with them. It runs next to the released Kinopeer and keeps its own settings, but works with the same qBittorrent and Prowlarr, so what it does to torrents is real.
@@ -19,9 +19,9 @@ support: https://github.com/kinopeer/kinopeer/issues
 gallery: []
 # Set by the Edge workflow: the commits since the previous edge build.
 releaseNotes: >-
-  - fix: a sheet at its new height already keeps its scrollbar to the glide's end (#854)
+  - fix: Settings' connection cards keep their words whole on narrow phones (#856)
 
-  - fix: a long name or folder stays inside its edge (#855)
+  - chore: the server's tests of a time limit run it out themselves, not by the clock (#857)
 dependencies:
   - qbittorrent
   - prowlarr
