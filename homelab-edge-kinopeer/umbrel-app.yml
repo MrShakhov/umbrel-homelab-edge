@@ -6,7 +6,7 @@ tagline: Kinopeer built from its main branch after every merge
 icon: https://raw.githubusercontent.com/MrShakhov/umbrel-homelab-edge/main/homelab-edge-kinopeer/icon.svg
 category: media
 # Set by the Kinopeer repository's Edge workflow: the version in its package.json and the commit.
-version: "1.6.0+ec876e9"
+version: "1.6.0+0838bbd"
 port: 8798
 description: >-
   Kinopeer as it is on its main branch, rebuilt after every merge: the changes that are not released yet, with the bugs that come with them. It runs next to the released Kinopeer and keeps its own settings, but works with the same qBittorrent and Prowlarr, so what it does to torrents is real.
@@ -19,15 +19,7 @@ support: https://github.com/kinopeer/kinopeer/issues
 gallery: []
 # Set by the Edge workflow: the commits since the previous edge build.
 releaseNotes: >-
-  - feat: tick a torrent's files in place of the Skip priority (#883)
-
-  - chore: npm test starts jsdom once per worker, and only for the tests that need a DOM (#881)
-
-  - chore: the add sheet's tests click Download once it's enabled (#880)
-
-  - docs: what stays of a torrent's old folder after naming (#877)
-
-  - chore: each version of the TMDB proxy has a cache of its own (#873)
+  - fix: a sheet says why its button failed over the button (#882)
 dependencies:
   - qbittorrent
   - prowlarr
