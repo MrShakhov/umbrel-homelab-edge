@@ -7,7 +7,7 @@ services:
       APP_PORT: 8080
   web:
     # Set by the Kinopeer repository's Edge workflow on every push to its main branch.
-    image: ghcr.io/kinopeer/kinopeer:sha-ed04b08@sha256:64dab6e660b9abf24e065289460e27b856c1033d20283f2c5676bff7abcd8eb2
+    image: ghcr.io/kinopeer/kinopeer:sha-db01f8c@sha256:76ef0a9ba6386c0bd69af54eb8f80b33ae57bc336fea2bac221dc3f9f433f51e
     restart: on-failure
     user: "1000:1000"
     environment:
